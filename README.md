@@ -14,3 +14,4 @@ serverler.sh
 git clone <REPO_URL>
 cd devops-skriptler
 ./disk.sh
+Yeni satir

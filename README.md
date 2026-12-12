@@ -1,4 +1,4 @@
-Ayla Xelilli
+# Sirketin Devops aletleri
 serverler.sh
 ##skriptler
 -fayl_info.sh

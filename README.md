@@ -1,4 +1,4 @@
-Ayla Xelilli
+# Server yoxlama skriptleri
 serverler.sh
 ##skriptler
 -fayl_info.sh

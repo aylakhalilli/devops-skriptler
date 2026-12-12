@@ -9,3 +9,8 @@ serverler.sh
 -haqqimda.sh
 -serverler.sh
 -vaxt.sh
+##istifade
+```bash
+git clone <REPO_URL>
+cd devops-skriptler
+./disk.sh
